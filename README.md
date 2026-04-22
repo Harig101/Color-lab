@@ -2,7 +2,6 @@
 
 单文件 Web 调色学习工具。纯 WebGL + vanilla JS，无构建步骤，浏览器直开。
 
-![screenshot](https://via.placeholder.com/800x400?text=Color+Lab)
 
 ## 功能
 
