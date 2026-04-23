@@ -12,7 +12,7 @@
 - **对比预览**：空格键原图 / 分屏拖拽 / 参数 5 档扫描网格
 - **Undo/Redo**：`Ctrl+Z` / `Ctrl+Shift+Z`，覆盖所有状态
 - **变换**：旋转 90°/180°/270° + 水平/垂直翻转
-- **主题切换**：Studio 暗色 / Island 动森风（右上角 🏝 切换）
+- **主题切换**：Studio 暗色 / Island 动森风（右上角 🏝 切换）组件来自 https://github.com/guokaigdg/animal-island-ui 
 - **Shader 质感优化**：线性空间运算 / 稳定 grain / 8-bit 抖动 / 明暗四段柔化 mask
 
 ## 使用
